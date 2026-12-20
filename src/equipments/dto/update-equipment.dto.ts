@@ -1,0 +1,1 @@
+export type { UpdateEquipmentDto } from '../schemas/equipment.schema.js';
